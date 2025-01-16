@@ -7,5 +7,6 @@ Bem-vindo à Wiki do AllValidationsBR! Aqui você encontrará toda a documentaç
 - [Instalação](Instalação)
 - [Funcionalidades](Funcionalidades)
 - [AllValidations](class-AllValidations)
+- [ContractValidations](class-ContractValidations)
 - [Contribuições](Contribuições)
 - [Licença](Licença)
