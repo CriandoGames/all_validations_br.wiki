@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  📄 Licenciado sob a <a href="Licenca.md">Licença MIT</a>.
+  📄 Licenciado sob a <a href="https://github.com/CriandoGames/all_validations_br/blob/main/LICENSE">Licença MIT</a>.
 </p>
 
 
