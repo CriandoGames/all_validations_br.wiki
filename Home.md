@@ -10,4 +10,4 @@ Bem-vindo à Wiki do AllValidationsBR! Aqui você encontrará toda a documentaç
 - [ContractValidations](class-ContractValidations)
 - [HelperUtil](class-HelperUtil)
 - [Contribuições](Contribuições)
-- [Licença](Licença)
+- [Licença](https://github.com/CriandoGames/all_validations_br/blob/main/LICENSE)
