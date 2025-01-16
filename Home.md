@@ -8,5 +8,6 @@ Bem-vindo à Wiki do AllValidationsBR! Aqui você encontrará toda a documentaç
 - [Funcionalidades](Funcionalidades)
 - [AllValidations](class-AllValidations)
 - [ContractValidations](class-ContractValidations)
+- [HelperUtil](class-HelperUtil)
 - [Contribuições](Contribuições)
 - [Licença](Licença)
